@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8e2440"/><stop offset="1" stop-color="#e8a33d"/></linearGradient></defs>
+<rect width="720" height="300" rx="24" fill="#170a10"/>
+<text x="36" y="44" fill="#fdf3e7" font-size="21" font-weight="bold" font-family="sans-serif">ARA 293 · Hospitalidade &amp; Acolhida — demo</text>
+<text x="196" y="100" fill="#f7e8d8" font-size="15" text-anchor="end" font-family="sans-serif">Cobertura de acolhida</text><rect x="210" y="78" width="430" height="30" rx="15" fill="#3a1420"/><rect x="210" y="78" width="430" height="30" rx="15" fill="url(#g)"/><text x="652" y="100" fill="#f2c078" font-size="16" font-weight="bold" font-family="sans-serif">100</text>
+<text x="196" y="168" fill="#f7e8d8" font-size="15" text-anchor="end" font-family="sans-serif">Capacidade usada</text><rect x="210" y="146" width="430" height="30" rx="15" fill="#3a1420"/><rect x="210" y="146" width="387" height="30" rx="15" fill="url(#g)"/><text x="609" y="168" fill="#f2c078" font-size="16" font-weight="bold" font-family="sans-serif">90</text>
+<text x="196" y="236" fill="#f7e8d8" font-size="15" text-anchor="end" font-family="sans-serif">Afinidade média (×10)</text><rect x="210" y="214" width="430" height="30" rx="15" fill="#3a1420"/><rect x="210" y="214" width="254" height="30" rx="15" fill="url(#g)"/><text x="476" y="236" fill="#f2c078" font-size="16" font-weight="bold" font-family="sans-serif">59</text>
+<text x="36" y="278" fill="#d9b48f" font-size="13" font-family="sans-serif">9/9 pessoas novas acolhidas · afinidade média 5.9</text>
+</svg>
